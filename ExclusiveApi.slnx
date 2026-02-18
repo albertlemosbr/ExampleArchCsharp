@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExclusiveApi.Application/ExclusiveApi.Application.csproj" />
+    <Project Path="src/ExclusiveApi.Domain/ExclusiveApi.Domain.csproj" />
+    <Project Path="src/ExclusiveApi.Functions/ExclusiveApi.Functions.csproj" />
+    <Project Path="src/ExclusiveApi.Infrastructure/ExclusiveApi.Infrastructure.csproj" />
+  </Folder>
+</Solution>

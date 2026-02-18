@@ -1,0 +1,22 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+*/bin
+*/obj
+__azurite_*
+__blobstorage_*
+__queuestorage_*
+
+TestResults
+CoverageReportHTML
+
+
+.DS_Store
+dotnet-tools.json
+
+.history
+AzuriteConfig
+bin/
+obj
