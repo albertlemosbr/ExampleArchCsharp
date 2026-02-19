@@ -5,4 +5,8 @@
     <Project Path="src/ExclusiveApi.Functions/ExclusiveApi.Functions.csproj" />
     <Project Path="src/ExclusiveApi.Infrastructure/ExclusiveApi.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ExclusiveApi.Application.Tests/ExclusiveApi.Application.Tests.csproj" />
+    <Project Path="tests/ExclusiveApi.Infrastructure.Tests/ExclusiveApi.Infrastructure.Tests.csproj" />
+  </Folder>
 </Solution>

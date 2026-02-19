@@ -1,4 +1,4 @@
-using ExclusiveApi.Domain.Entities;
+using ExclusiveApi.Domain.Entities.Banners;
 using Microsoft.EntityFrameworkCore;
 
 namespace ExclusiveApi.Infrastructure.Persistence;

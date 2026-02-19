@@ -1,4 +1,4 @@
-namespace ExclusiveApi.Domain.Entities;
+namespace ExclusiveApi.Domain.Entities.Banners;
 
 public class Banner
 {

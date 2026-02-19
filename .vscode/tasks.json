@@ -76,6 +76,33 @@
 			"command": "host start",
 			"isBackground": true,
 			"problemMatcher": "$func-dotnet-watch"
+		},
+		{
+			"label": "Application Tests + Coverage (Clean)",
+			"type": "shell",
+			"command": "rm -rf coverage coverage-report && dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=opencover /p:CoverletOutput=./coverage/ && reportgenerator -reports:coverage/coverage.opencover.xml -targetdir:coverage-report -reporttypes:Html && open coverage-report/index.html",
+			"options": {
+				"cwd": "${workspaceFolder}/tests/ExclusiveApi.Application.Tests"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Infrastructure Tests + Coverage (Clean)",
+			"type": "shell",
+			"command": "rm -rf coverage coverage-report && dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=opencover /p:CoverletOutput=./coverage/ && reportgenerator \"-reports:coverage/*.xml\" -targetdir:coverage-report -reporttypes:Html && open coverage-report/index.html",
+			"options": {
+				"cwd": "${workspaceFolder}/tests/ExclusiveApi.Infrastructure.Tests"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "All Tests + Combined Coverage (Clean)",
+			"type": "shell",
+			"command": "rm -rf coverage coverage-report && dotnet test tests/ExclusiveApi.Application.Tests /p:CollectCoverage=true /p:CoverletOutput=$(pwd)/coverage/Application. /p:CoverletOutputFormat=opencover && dotnet test tests/ExclusiveApi.Infrastructure.Tests /p:CollectCoverage=true /p:CoverletOutput=$(pwd)/coverage/Infrastructure. /p:CoverletOutputFormat=opencover && reportgenerator \"-reports:coverage/*.xml\" -targetdir:coverage-report -reporttypes:Html && open coverage-report/index.html",
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": []
 		}
 	]
 }

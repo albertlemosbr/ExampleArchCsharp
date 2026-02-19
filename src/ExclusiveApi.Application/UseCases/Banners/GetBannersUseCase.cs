@@ -20,6 +20,12 @@ public class GetBannersUseCase
     string? startDate,
     string? endDate)
     {
+        if (pageNumber <= 0)
+            pageNumber = 1;
+
+        if (pageSize <= 0)
+            pageSize = 10;
+
         var resolvedStart = DateRangeHelper.ResolveStartDate(startDate);
         var resolvedEnd = DateRangeHelper.ResolveEndDate(endDate);
 

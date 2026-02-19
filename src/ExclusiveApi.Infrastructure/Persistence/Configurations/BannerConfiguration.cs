@@ -1,4 +1,4 @@
-using ExclusiveApi.Domain.Entities;
+using ExclusiveApi.Domain.Entities.Banners;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 

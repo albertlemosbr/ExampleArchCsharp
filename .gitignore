@@ -20,3 +20,5 @@ dotnet-tools.json
 AzuriteConfig
 bin/
 obj
+coverage/
+coverage-report/
